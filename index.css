@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css2?family=Iosevka+Charon+Mono:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+   height: 100vh;
+   width: 100%;
+   background-color: rgba(193, 193, 99, 0.55);
+    font-family: "Iosevka Charon Mono", monospace;
+}
+.hero{
+    background: url(food/bopster.jpg);
+    background-position: center;
+    background-size: cover;
+   height: 100vh;
+   width: 100%;
+    border-radius: 7px;
+    border: 7px solid white;
+    position: relative;
+     /* color: rgba(202, 41, 41, 0.797); */
+   
+}
+nav{
+    background-color:  rgba(193, 193, 99, 0.55);
+}
+.hero *{
+ position: relative;
+    z-index: 2;
+}
+.hero::before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+     width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.42);
+   
+}
+.navbar-brand{
+    color: white;
+    text-transform: uppercase;
+    font-size: 30px;
+    font-weight: 700;
+}
+a{
+    color: white;
+    text-transform: capitalize;
+     font-size: 20px;
+    font-weight: 600;
+}
+a:hover{
+    border: 4px solid white;
+    color: white;
+}
+nav{
+   
+    width: 100%;          /* يأخذ كامل عرض الشاشة */
+    margin: 0;            /* يلغي أي margin */
+    padding: 0;           /* يلغي أي padding إضافي */
+    position: fixed !important;   /* لو حابة تضيف fixed ممكن تغيرها */
+    left: 0;
+    top: 0;
+  z-index: 1000;
+    height: 15%;
+    background-color: rgba(138, 138, 45, 0.767);
+    border-radius: 15px;
+    border: 8px solid white;
+
+  
+}
+.minihero{
+    text-align: center;
+    border-radius: 8px;
+    border: 5px solid 8px;
+    cursor: pointer;
+    text-transform: capitalize;
+    font-weight: 600;
+    font-size: 30px;
+    z-index: 999;
+      transform: translateY(130px);
+   
+}
+.minihero .btn{
+    border-radius: 8px;
+    border: 8px solid white;
+    z-index: 1000;
+}
+.minihero .btn:hover{
+ transition: 0.5s;
+    scale: 1.2;
+    background-color: rgba(255, 255, 0, 0.358); 
+   color: white;
+}
+.texthero{
+    color: white;
+    text-align: center;
+}
+.texthero h1{
+    text-transform: uppercase;
+    transform: translateY(200px);
+}
+.texthero h3{
+     transform: translateY(200px);
+     text-transform: capitalize;
+}
+.texthero h4{
+    transform: translateY(2000px);
+     text-transform: capitalize;
+}
+.card{
+height:100%;
+border:none;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+ transition: 0.5s;
+}
+
+.card img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.card-body{
+display:flex;
+flex-direction:column;
+gap:12px;
+text-align: center;
+}
+
+.card .d-flex{
+margin-top:auto;
+}
+.card:hover{
+   transform: translateY(-10px);
+box-shadow:0 10px 20px rgba(0,0,0,0.2);
+/* background-color:rgba(42, 95, 188, 0.667)  */
+}
